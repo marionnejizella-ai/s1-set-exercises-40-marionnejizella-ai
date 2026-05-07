@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Layout</title>
+    <style>
+        /* Container for image and text */
+        .container {
+            display: flex;
+            align-items: center; /* vertically center the content */
+            justify-content: space-between; /* space between text and image */
+            padding: 20px;
+            max-width: 800px;
+            margin: auto;
+            border: 1px solid #ccc;
+            background-color: #f9f9f9;
+        }
+
+        /* Text styling */
+        .text {
+            flex: 1; /* take remaining space */
+            font-family: Arial, sans-serif;
+            font-size: 18px;
+            line-height: 1.6;
+            margin-right: 20px; /* space between text and image */
+        }
+
+        /* Image styling */
+        .image {
+            max-width: 300px;
+            height: auto;
+            border-radius: 10px;
+        }
+
+        /* Responsive for smaller screens */
+        @media (max-width: 600px) {
+            .container {
+                flex-direction: column; /* stack text and image */
+                text-align: center;
+            }
+            .text {
+                margin-right: 0;
+                margin-bottom: 15px;
+            }
+            .image {
+                max-width: 100%;
+            }
+        }
+    </style>
+
+    <title>Center Text Example</title>
+
+    <style>
+        body {
+            display: flex;
+            justify-content: center;   /* center horizontally */
+            align-items: center;       /* center vertically */
+            height: 100vh;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            text-align: center; /* center text inside */
+        }
+    </style>
+</head>
+
+<body>
+
+        <title>Center Align Text</title>
+    <div class="container">
+        <div class="text">
+             <div class="center-container">
+            <h1>J's Gallery</h1>
+            <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Gallery</a>
+            </nav>
+        <title>Text Left, Image Right</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+         <p>
+                Lorem ipsum odor amet, consectetuer adipiscing elit. Praesent mollis 
+                adipiscing per id libero libero. Tempus pretium netus molestie scelerisque 
+                facilisis tristique volutpat ultricies. Nostra ligula ac pulvinar rutrum non 
+                rhoncus mauris facilisi. Quisque maximus commodo sollicitudin, montes congue 
+                imperdiet. Est malesuada vivamus vestibulum ante aenean class. Per integer 
+                aptent ullamcorper sagittis posuere dignissim morbi scelerisque. Fringilla 
+                primis sagittis lorem erat integer; vulputate nullam. Porta purus habitant id 
+                fermentum nec ex, proin mauris sem. Lectus ultrices nibh lobortis tempus 
+                facilisis sit conubia taciti. Non torquent amet nibh elit ante fermentum 
+                praesent cras. Et suspendisse egestas eros erat aptent sollicitudin. 
+                Nulla tortor purus posuere auctor himenaeos malesuada. Turpis phasellus enim 
+                venenatis aliquam pellentesque senectus, id ultrices. Praesent tellus 
+                consequat phasellus cubilia mattis mauris natoque litora. Fringilla cursus 
+                montes inceptos nec venenatis platea..
+            </p>
+        <img src="https://ia600103.us.archive.org/9/items/cow_20260314/COW.jpg" 
+        alt="Example Image" class="image">
+    </div>
+
+</style>
+</head>
+
+<body>
+
+</style>
+
+    <title>Visual Collage Layout</title>
+    <style>
+        /* VS Code inspired dark theme */
+        body {
+            margin: 0;
+            background-color: #1e1e1e; 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .row {
+            display: flex;
+            gap: 10px;
+            height: 200px;
+        }
+
+        .item {
+            flex: 1;
+            background-size: cover;
+            background-position: center;
+            border-radius: 4px;
+            overflow: hidden;
+            position: relative;
+        }
+        
+       
+        .fog-street {
+            background-image: url('https://dn711008.ca.archive.org/0/items/city-sunset/city%20sunset.jpg');
+        }
+
+        /* Middle Row: Camera + Snowy Forest */
+        .camera {
+            flex: 1;
+            background-image: url('https://dn711105.ca.archive.org/0/items/camera-picture/camera%20picture.jpg');
+        }
+
+        .snow-forest {
+            flex: 2;
+            background-image: url('https://dn721504.ca.archive.org/0/items/snow_20260314/snow.jpg');
+        }
+
+        /* Bottom Row: Hills + Vintage Car */
+        .hills {
+            flex: 2;
+            background-image: url('https://dn711202.ca.archive.org/0/items/nature_202603/nature.jpg');
+        }
+
+        .vintage-car {
+            flex: 1;
+            background-image: url('https://dn710207.ca.archive.org/0/items/johns-car-jpg/johns%20car%20jpg.jpg');
+        }
+    </style>
+</head>
+<body>
+
+    <div class="collage-wrapper">
+        <!-- Example Direct Video Link -->
+   <div style="display: flex; justify-content: flex-start;">
+    <!-- For HTML5 Video Files -->
+    <video width="400" controls>
+        <source src="https://ia801501.us.archive.org/10/items/webdev.mp4/webdev.mp4.mp4" type="video/mp4">
+    </video>
+            <div class="item fog-street"></div>
+        </div>
+
+        <!-- Row 2: Camera and Forest -->
+        <div class="row">
+            <div class="item camera"></div>
+            <div class="item snow-forest"></div>
+        </div>
+
+        <!-- Row 3: Landscape and Car -->
+        <div class="row">
+            <div class="item hills"></div>
+            <div class="item vintage-car"></div>
+        </div>
+    </div>
+
+</body>
+</html>
